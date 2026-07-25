@@ -1,0 +1,18 @@
+{
+  "name": "Nokta - Loyalty PWA",
+  "short_name": "Nokta",
+  "description": "Digital Loyalty PWA for local businesses",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#4F46E5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
